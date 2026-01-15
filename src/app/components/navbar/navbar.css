@@ -1,0 +1,14 @@
+nav {
+  background-color: lightblue;
+  backdrop-filter: blur(5px);
+  min-height: 10vh;
+}
+
+.navbar-toggler:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.nav-link {
+  white-space: nowrap;
+}

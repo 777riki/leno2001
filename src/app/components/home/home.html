@@ -1,0 +1,305 @@
+<!-- HERO -->
+<section class="hero">
+    <video
+        class="video-bg"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="/hero.jpg"
+        aria-hidden="true"
+    >
+        <source src="/video.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content text-center">
+        <h1 class="montserrat-bold">
+            CENTRO NATATORIO<br />
+            LENO 2001
+        </h1>
+
+        <p class="lato-regular">
+            Passa una giornata nella nostra piscina!
+        </p>
+
+        <a routerLink="/nuoto-libero" class="btn btn-outline-light btn-lg rounded-pill px-5">
+            Scopri i nostri prezzi <i class="bi bi-arrow-right"></i>
+        </a>
+    </div>
+</section>
+
+
+<section class="container orari-section py-5">
+    <div class="row g-4">
+        <!-- SEGRETERIA -->
+        <div class="col-md-6 col-lg-4">
+            <div class="orari-card h-100">
+                <div class="orari-header">
+                    <i class="bi bi-person-lines-fill"></i>
+                    <h3 class="montserrat-bold">Segreteria</h3>
+                </div>
+
+                <ul class="orari-list lato-regular">
+                    <li>
+                        <span>Lunedì – Venerdì</span>
+                        <strong>9:00 – 21:30</strong>
+                    </li>
+                    <li>
+                        <span>Sabato – Domenica</span>
+                        <strong>9:00 – 19:30</strong>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- NUOTO LIBERO -->
+        <div class="col-md-6 col-lg-4">
+            <div class="orari-card h-100">
+                <div class="orari-header">
+                    <i class="bi bi-water"></i>
+                    <h3 class="montserrat-bold">Nuoto Libero</h3>
+                </div>
+
+                <ul class="orari-list lato-regular">
+                    <li>
+                        <span>Lunedì – Venerdì</span>
+                        <strong>7:00 – 21:00</strong>
+                    </li>
+                    <li class="orari-sub">
+                        <span>7:00 – 9:00</span>
+                        <em>solo abbonati</em>
+                    </li>
+                    <li>
+                        <span>Sabato – Domenica</span>
+                        <strong>9:00 – 19:00</strong>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- SALA PESI -->
+        <div class="col-md-6 col-lg-4">
+            <div class="orari-card h-100">
+                <div class="orari-header">
+                    <i class="bi bi-activity"></i>
+                    <h3 class="montserrat-bold">Sala Pesi</h3>
+                </div>
+
+                <ul class="orari-list lato-regular">
+                    <li>
+                        <span>Lunedì – Venerdì</span>
+                        <strong>7:30 – 21:30*</strong>
+                    </li>
+                    <li>
+                        <span>Sabato</span>
+                        <strong>9:00 – 18:00</strong>
+                    </li>
+                    <li>
+                        <span>Domenica</span>
+                        <strong>9:00 – 13:00</strong>
+                    </li>
+                </ul>
+
+                <p class="orari-note">* Orario di chiusura totale impianto</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="container text-center py-5">
+    <a href="regolamento.pdf" download style="color: black; text-decoration: none;">
+        <p class="lato-regular"><i class="bi bi-download"></i> Regolamento dell'impianto</p></a>
+</section>
+
+
+<section class="servizi-section py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5 fw-bold montserrat-bold">
+            ESPLORA I NOSTRI SERVIZI
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- CARD -->
+            <div class="col-6 col-md-6">
+                <a routerLink="/corsi-di-nuoto" class="servizio-card servizio-large">
+                    <img src="corsidinuoto.png" alt="Corsi di nuoto" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Corsi di nuoto</h3>
+                        <p class="lato-regular">Immergiti e impara<br>insieme a noi</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-6">
+                <a routerLink="/fitness" class="servizio-card servizio-large">
+                    <img src="fitness.jpeg" alt="Corsi fitness" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Corsi fitness</h3>
+                        <p class="lato-regular">Muoviti in modo creativo</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <a routerLink="/acquafitness" class="servizio-card">
+                    <img src="acquafitness.png" alt="Acquafitness" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Acquafitness</h3>
+                        <p class="lato-regular">Muoviti in modo divertente</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <a routerLink="/nuoto-libero" class="servizio-card">
+                    <img src="piscina.jpg" alt="Piscina" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Piscina</h3>
+                        <p class="lato-regular">Nuoto libero</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <a routerLink="/sala-pesi" class="servizio-card">
+                    <img src="salapesi.jpg" alt="Sala pesi" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Sala pesi</h3>
+                        <p class="lato-regular">Allenati insieme a noi</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <a routerLink="/estetica-avanzata" class="servizio-card">
+                    <img src="estetica.jpeg" alt="Estetica" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Estetica</h3>
+                        <p class="lato-regular">Esplora</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <a routerLink="/area-wellness" class="servizio-card">
+                    <img src="dayspa.jpg" alt="Day Spa" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Day Spa</h3>
+                        <p class="lato-regular">Rilassati insieme a noi</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <a routerLink="/pro-shop" class="servizio-card">
+                    <img src="shop2001.jpg" alt="Pro shop 2001" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Pro shop 2001</h3>
+                        <p class="lato-regular">Acquista da noi</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <a routerLink="/centri-estivi" class="servizio-card">
+                    <img src="centriestivi.jpg" alt="Centri estivi" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Centri estivi</h3>
+                        <p class="lato-regular">Divertimento anche per i più piccoli</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <a routerLink="/attivita-estive" class="servizio-card">
+                    <img src="attivitaestive.jpg" alt="Attività estive" />
+                    <div class="servizio-overlay">
+                        <h3 class="montserrat-bold">Attività estive</h3>
+                        <p class="lato-regular">
+                            Sono aperte le iscrizioni per i corsi<br>
+                            accelerati di nuoto Paperini e Ragazzi!
+                        </p>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="container py-5">
+
+    @if(showAlert) {
+    <div class="alert-overlay">
+        <div class="alert-box">
+            <p class="montserrat-bold">{{ alertMessage }}</p>
+            <button (click)="closeAlert()" class="lato-regular text-black"
+                style="background-color: lightblue;">OK</button>
+        </div>
+    </div>
+    }
+
+    <!-- Titolo e descrizione -->
+    <div class="text-center mb-5">
+        <h1 class="fw-bold montserrat-bold">Contattaci</h1>
+        <p class="lato-regular">Dicci cosa ne pensi!</p>
+    </div>
+
+    <!-- Form card -->
+    <div class="d-flex justify-content-center">
+        <div class="card shadow-lg border-0 rounded-4"
+            style="max-width: 800px; width: 100%;">
+            <div class="card-body p-4">
+
+                <form (ngSubmit)="sendEmail()">
+
+                    <!-- Nome -->
+                    <div class="mb-3">
+                        <label for="name" class="form-label lato-regular">Nome</label>
+                        <input type="text" class="form-control lato-regular form-focus" id="name" [(ngModel)]="name"
+                            name="name" placeholder="Il tuo nome" required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label lato-regular">Email</label>
+                        <input type="email" class="form-control lato-regular form-focus" id="email" [(ngModel)]="email"
+                            name="email" placeholder="La tua email" required>
+                    </div>
+
+                    <!-- Telefono -->
+                    <div class="mb-3">
+                        <label for="phone" class="form-label lato-regular">Telefono</label>
+                        <input type="tel" class="form-control lato-regular form-focus" id="phone" [(ngModel)]="phone"
+                            name="phone" placeholder="Il tuo numero di telefono" required>
+                    </div>
+
+                    <!-- Note opzionali -->
+                    <div class="mb-4">
+                        <label for="notes" class="form-label lato-regular">Corpo del testo</label>
+                        <textarea class="form-control lato-regular form-focus" id="notes" [(ngModel)]="notes"
+                            name="notes" rows="4" placeholder="Inserisci eventuali note"></textarea>
+                    </div>
+
+                    <!-- Bottone invio -->
+                    <button type="submit" class="btn w-100 shadow-lg lato-regular rounded-pill"
+                        style="height: 50px; background-color: lightblue">
+                        <i class="mx-1 bi bi-send-fill"></i> <span>Invia richiesta</span>
+                    </button>
+
+                </form>
+
+                <p class="text-center mt-4 mb-0 lato-regular">
+                    Ti risponderemo al più presto per confermare il preventivo!
+                </p>
+
+            </div>
+        </div>
+    </div>
+</section>

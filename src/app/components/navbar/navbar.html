@@ -1,0 +1,174 @@
+<nav class="navbar navbar-expand-lg shadow-lg sticky-top">
+  <div class="container-fluid px-3 px-lg-4">
+
+    <!-- LOGO -->
+    <a class="navbar-brand mx-4 my-2" routerLink="/" (click)="closeNavbar()">
+      <img src="logo.png" alt="Leno 2001" style="height: 6vh" />
+    </a>
+
+    <!-- TOGGLER -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- MENU -->
+    <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+      <ul class="navbar-nav align-items-lg-center gap-lg-2">
+
+        <!-- HOME -->
+        <li class="nav-item">
+          <a
+            class="nav-link fw-bold lato-regular mx-4 my-2"
+            routerLink="/"
+            (click)="closeNavbar()"
+          >
+            <i class="bi bi-house me-1"></i> Home
+          </a>
+        </li>
+
+        <!-- PISCINA -->
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle fw-bold lato-regular mx-4 my-2"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            <i class="bi bi-water me-1"></i> Piscina
+          </a>
+
+          <ul class="dropdown-menu dropdown-menu-md-end dropdown-menu-center shadow-lg mt-lg-2">
+            <li>
+              <a class="dropdown-item" routerLink="/nuoto-libero" (click)="closeNavbar()">
+                Nuoto libero
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="/corsi-di-nuoto" (click)="closeNavbar()">
+                Corsi di nuoto
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="/acquafitness" (click)="closeNavbar()">
+                Acquafitness
+              </a>
+            </li>
+            <li>
+              <a
+                class="dropdown-item"
+                routerLink="/dolce-acqua-per-gestanti"
+                (click)="closeNavbar()"
+              >
+                Dolce acqua per gestanti
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <!-- FITNESS & WELLNESS -->
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle fw-bold lato-regular mx-4 my-2"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            <i class="bi bi-heart-pulse me-1"></i> Fitness & Wellness
+          </a>
+
+          <ul class="dropdown-menu dropdown-menu-md-end dropdown-menu-center shadow-lg mt-lg-2">
+            <li>
+              <a class="dropdown-item" routerLink="/sala-pesi" (click)="closeNavbar()">
+                Sala pesi
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="/fitness" (click)="closeNavbar()">
+                Fitness
+              </a>
+            </li>
+            <li><hr class="dropdown-divider" /></li>
+            <li>
+              <a class="dropdown-item" routerLink="/area-wellness" (click)="closeNavbar()">
+                Area wellness
+              </a>
+            </li>
+            <li>
+              <a
+                class="dropdown-item"
+                routerLink="/estetica-avanzata"
+                (click)="closeNavbar()"
+              >
+                Estetica avanzata
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <!-- ESTATE -->
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle fw-bold lato-regular mx-4 my-2"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            <i class="bi bi-sun me-1"></i> Estate
+          </a>
+
+          <ul class="dropdown-menu dropdown-menu-md-end dropdown-menu-center shadow-lg mt-lg-2">
+            <li>
+              <a class="dropdown-item" routerLink="/attivita-estive" (click)="closeNavbar()">
+                Attività estive
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="/centri-estivi" (click)="closeNavbar()">
+                Centri estivi {{ currentYear() }}
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <!-- INFO -->
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle fw-bold lato-regular mx-4 my-2"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            <i class="bi bi-info-circle me-1"></i> Info
+          </a>
+
+          <ul class="dropdown-menu dropdown-menu-md-end dropdown-menu-center shadow-lg mt-lg-2">
+            <li>
+              <a class="dropdown-item" routerLink="/contatti" (click)="closeNavbar()">
+                Contatti
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="/safeguarding" (click)="closeNavbar()">
+                Safeguarding
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="/pro-shop" (click)="closeNavbar()">
+                Pro shop 2001
+              </a>
+            </li>
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
