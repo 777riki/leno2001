@@ -1,0 +1,70 @@
+.rules-hero {
+  max-width: 900px;
+  margin: auto;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.rules-section {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 1.5rem;
+  border-radius: 16px;
+  background: #f8f9fa;
+}
+
+.rules-section.highlight {
+  background: #e7f5ff;
+  border-left: 5px solid #0d6efd;
+}
+
+.rules-section h2 {
+  margin-bottom: 1rem;
+}
+
+.rules-list {
+  list-style: none;
+  padding: 0;
+}
+
+.rules-list li {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #dc3545;
+}
+
+
+.faq-section {
+    background: #f8f9fa;
+}
+
+.accordion-button {
+    font-size: 1rem;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #e7f5ff;
+    color: #000;
+}
+
+.tariffario-section {
+    background: #f8f9fa;
+}
+
+.tariffario-wrapper {
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.tariffario-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
